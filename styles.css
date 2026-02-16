@@ -1,0 +1,14 @@
+body{
+  background:#f6f7fb;
+}
+
+.wallet-card{
+  max-width:500px;
+  margin:60px auto;
+  border-radius:15px;
+}
+
+.balance{
+  font-size:32px;
+  font-weight:bold;
+}
